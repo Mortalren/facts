@@ -1,0 +1,9 @@
+---
+- name: Run with facts gathering
+  hosts: all
+  gather_facts: false
+
+  tasks:
+    - name: Print static message
+      ansible.builtin.debug:
+        msg: "Playbook execution completed"

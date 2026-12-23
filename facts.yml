@@ -1,0 +1,12 @@
+---
+- name: Display host facts
+  hosts: web1
+
+  tasks:
+    - name: Show total memory in MB
+      ansible.builtin.debug:
+        var: ansible_facts['memtotal_mb']
+
+    - name: Show OS distribution
+      ansible.builtin.debug:
+        var: ansible_facts['distribution']
